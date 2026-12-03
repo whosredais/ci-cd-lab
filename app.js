@@ -6,7 +6,7 @@ app.get('/', (req, res) => {
 });
 
 app.get('/health', (req, res) => {
-  res.status(200).send('KO');
+  res.status(200).send('OK');
 });
 
 module.exports = app;
